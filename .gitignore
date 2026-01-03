@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Virtual Environments
+venv/
+env/
+ENV/
+
+# Project Specific
+*.zip
+*.mp4
+*.pdf
+*.doc
+*.docx
+*.drawio
+
+# Directories
+CRISP_Ml/
+Data/
+Object Detection.v1i.coco/
+PowerPoint Presentation/
+Project_Charter_Document-Template23/
+Research Tracker Template/
+
+# Model files
+*.pt
